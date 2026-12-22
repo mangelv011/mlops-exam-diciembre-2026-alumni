@@ -91,7 +91,7 @@
 * C. El componente `ConfigMap` de Kubernetes es el encargado de convertir los JSON recibidos en tensores optimizados antes de pasarlos a la GPU.
 * D. El demonio `kube-proxy` analiza la distribución estadística de las predicciones para enrutar tráfico automáticamente hacia el mejor modelo.
 
-**Respuesta:** a,b
+**Respuesta:** a,c
 
 **11. Al monitorizar un modelo en producción con Prometheus y Grafana, ¿qué indicadores reflejan degradación de datos o del rendimiento estadístico del modelo?**
 * A. Un cambio sostenido en la distribución de las features de entrada respecto a la línea base de entrenamiento (Data Drift).
